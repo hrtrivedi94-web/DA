@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Table</title>
+    
+        <script>
+            function table(){
+
+                var no = document.getElementById("fn").value;
+                var output = "";
+                console.log("Function called"+no);
+
+                for(var i=1; i<=10; i++){
+
+                    if(no == ""){
+                        alert("Please Enter a Number");
+                        return;
+                    }
+                    else{
+                    output += no+ ' * ' +i+ ' = ' +no*i+ '<br>';
+                    // console.log("output: " +output);
+                    }
+                }
+
+                document.getElementById("result").innerHTML = output;
+            }   
+        </script>
+    </head>
+    <body>
+        <label>Enter a Number:</label>
+    <input id="fn" type="number" placeholder="Enter Number">
+    </body>
+
+    <br><br>
+
+    <button onclick="table()">Click to Generate the Table</button>
+
+    <br><br>
+    Result:
+    <div id="result">  </div>
+
+</html>
